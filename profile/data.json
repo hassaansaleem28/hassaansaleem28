@@ -131,7 +131,7 @@
   {
    "repo": "Tracer-Cloud/opensre",
    "number": 4723,
-   "title": "refactor: StrEnums for LLM auth kinds",
+   "title": "refactor: StrEnums for LLM auth kinds ",
    "url": "https://github.com/Tracer-Cloud/opensre/pull/4723",
    "opened": "2026-08-04T17:04:56Z",
    "merged": "2026-08-09T06:56:15Z"
@@ -139,7 +139,7 @@
   {
    "repo": "OWASP/Nest",
    "number": 5341,
-   "title": "feat(o11y): add o11y terraform module for VM",
+   "title": "feat(o11y): add o11y terraform module for VM ",
    "url": "https://github.com/OWASP/Nest/pull/5341",
    "opened": "2026-07-31T13:54:51Z",
    "merged": "2026-11-22T20:39:16Z"
@@ -243,7 +243,7 @@
   {
    "repo": "OWASP/Nest",
    "number": 5086,
-   "title": "Sync feature/o11y with main",
+   "title": " Sync feature/o11y with main",
    "url": "https://github.com/OWASP/Nest/pull/5086",
    "opened": "2026-06-29T10:40:52Z",
    "merged": "2026-06-29T15:12:49Z"
@@ -411,7 +411,7 @@
   {
    "repo": "OWASP/Nest",
    "number": 4502,
-   "title": "feat(infra): add ECS container health checks",
+   "title": "feat(infra): add ECS container health checks ",
    "url": "https://github.com/OWASP/Nest/pull/4502",
    "opened": "2026-04-05T07:22:43Z",
    "merged": "2026-04-11T02:11:18Z"
@@ -435,7 +435,7 @@
   {
    "repo": "OWASP/Nest",
    "number": 4075,
-   "title": "docs: add/improve overview pgs for backend, frontend, schema, & SDKs",
+   "title": " docs: add/improve overview pgs for backend, frontend, schema, & SDKs",
    "url": "https://github.com/OWASP/Nest/pull/4075",
    "opened": "2026-02-25T16:46:15Z",
    "merged": "2026-03-04T00:28:17Z"
@@ -451,7 +451,7 @@
   {
    "repo": "OWASP/Nest",
    "number": 4002,
-   "title": "feat: add hadolint for dockerfiles",
+   "title": "feat: add hadolint for dockerfiles  ",
    "url": "https://github.com/OWASP/Nest/pull/4002",
    "opened": "2026-02-19T18:18:11Z",
    "merged": "2026-02-21T03:50:58Z"
@@ -459,7 +459,7 @@
   {
    "repo": "OWASP/Nest",
    "number": 3998,
-   "title": "feat: Add bmake pre-commit hook",
+   "title": "feat: Add bmake pre-commit hook ",
    "url": "https://github.com/OWASP/Nest/pull/3998",
    "opened": "2026-02-18T18:26:40Z",
    "merged": "2026-02-19T20:56:22Z"
@@ -483,9 +483,9 @@
   {
    "repo": "OWASP/Nest",
    "number": 3796,
-   "title": "CI: Add ansible-lint workflow for Ansible playbooks",
+   "title": "CI:  Add ansible-lint workflow for Ansible playbooks",
    "url": "https://github.com/OWASP/Nest/pull/3796",
-   "opened": "2026-02-06T03:17:17Z",
+   "opened": "2026-02-06T03:17:16Z",
    "merged": "2026-02-09T04:43:11Z"
   },
   {
@@ -499,95 +499,74 @@
  ],
  "open": [
   {
-   "repo": "jaegertracing/jaeger-ui",
-   "number": 5027,
-   "title": "ci(release): Add SLSA build provenance to release artifacts",
-   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5027",
-   "opened": "2026-12-14T00:00:00Z"
-  },
-  {
    "repo": "OWASP/Nest",
    "number": 6343,
    "title": "Sync feature/o11y with main",
    "url": "https://github.com/OWASP/Nest/pull/6343",
-   "opened": "2026-12-24T00:00:00Z"
+   "opened": "2026-12-24T09:32:15Z"
   },
   {
    "repo": "OWASP/Nest",
    "number": 6340,
    "title": "Simplify S3 integration tests using OpenTofu dynamic prevent_destroy",
    "url": "https://github.com/OWASP/Nest/pull/6340",
-   "opened": "2026-12-24T00:00:00Z"
+   "opened": "2026-12-24T07:43:45Z"
   },
   {
    "repo": "jaegertracing/jaeger",
    "number": 10651,
    "title": "fix(clickhouse): Exclude upper bound of trace and span searches",
    "url": "https://github.com/jaegertracing/jaeger/pull/10651",
-   "opened": "2026-12-24T00:00:00Z"
-  },
-  {
-   "repo": "Apicurio/apicurio-registry",
-   "number": 11486,
-   "title": "fix(perf-tests): raise PostgreSQL max_connections and fix build commands",
-   "url": "https://github.com/Apicurio/apicurio-registry/pull/11486",
-   "opened": "2026-11-25T00:00:00Z"
-  },
-  {
-   "repo": "jaegertracing/jaeger",
-   "number": 10534,
-   "title": "feat(query): Surface trace truncation flag from QueryService and MCP tools",
-   "url": "https://github.com/jaegertracing/jaeger/pull/10534",
-   "opened": "2026-12-17T00:00:00Z"
+   "opened": "2026-12-24T04:54:06Z"
   },
   {
    "repo": "jaegertracing/jaeger-ui",
    "number": 5066,
    "title": "feat(timeline): Add custom attribute columns",
    "url": "https://github.com/jaegertracing/jaeger-ui/pull/5066",
-   "opened": "2026-12-19T00:00:00Z"
+   "opened": "2026-12-19T03:58:44Z"
   },
   {
-   "repo": "OWASP/Nest",
-   "number": 5405,
-   "title": "feat(o11y): add Grafana and stable VM endpoint",
-   "url": "https://github.com/OWASP/Nest/pull/5405",
-   "opened": "2026-08-11T00:00:00Z"
+   "repo": "jaegertracing/jaeger",
+   "number": 10534,
+   "title": "feat(query): Surface trace truncation flag from QueryService and MCP tools",
+   "url": "https://github.com/jaegertracing/jaeger/pull/10534",
+   "opened": "2026-12-17T05:11:42Z"
   },
   {
    "repo": "jaegertracing/jaeger-ui",
-   "number": 4895,
-   "title": "fix(graph): Show span links in Trace Graph",
-   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4895",
-   "opened": "2026-12-02T00:00:00Z"
+   "number": 5027,
+   "title": "ci(release): Add SLSA build provenance to release artifacts",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5027",
+   "opened": "2026-12-14T16:24:35Z"
   },
   {
    "repo": "jaegertracing/jaeger",
    "number": 10432,
    "title": "feat(es): Support link.traceID and link.spanID",
    "url": "https://github.com/jaegertracing/jaeger/pull/10432",
-   "opened": "2026-12-11T00:00:00Z"
+   "opened": "2026-12-11T16:04:44Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 4895,
+   "title": "fix(graph): Show span links in Trace Graph",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4895",
+   "opened": "2026-12-02T15:51:49Z"
   },
   {
    "repo": "OWASP/Nest",
    "number": 5928,
    "title": "Add Agents.md",
    "url": "https://github.com/OWASP/Nest/pull/5928",
-   "opened": "2026-11-29T00:00:00Z"
+   "opened": "2026-11-29T06:30:05Z"
   },
   {
-   "repo": "topoteretes/cognee-community",
-   "number": 390,
-   "title": "feat(connector): add monday.com data-source connector",
-   "url": "https://github.com/topoteretes/cognee-community/pull/390",
-   "opened": "2026-10-15T00:00:00Z"
-  },
-  {
-   "repo": "topoteretes/cognee-community",
-   "number": 391,
-   "title": "feat(connector): add Snowflake data-source connector",
-   "url": "https://github.com/topoteretes/cognee-community/pull/391",
-   "opened": "2026-10-15T00:00:00Z"
+   "repo": "Apicurio/apicurio-registry",
+   "number": 11486,
+   "title": "fix(perf-tests): raise PostgreSQL max_connections and fix build commands",
+   "url": "https://github.com/Apicurio/apicurio-registry/pull/11486",
+   "opened": "2026-11-25T04:19:36Z"
   },
   {
    "repo": "topoteretes/cognee-community",
@@ -595,6 +574,27 @@
    "title": "feat(connector): add Databricks data-source connector",
    "url": "https://github.com/topoteretes/cognee-community/pull/392",
    "opened": "2026-10-15T05:03:42Z"
+  },
+  {
+   "repo": "topoteretes/cognee-community",
+   "number": 391,
+   "title": "feat(connector): add Snowflake data-source connector",
+   "url": "https://github.com/topoteretes/cognee-community/pull/391",
+   "opened": "2026-10-15T04:59:42Z"
+  },
+  {
+   "repo": "topoteretes/cognee-community",
+   "number": 390,
+   "title": "feat(connector): add monday.com data-source connector",
+   "url": "https://github.com/topoteretes/cognee-community/pull/390",
+   "opened": "2026-10-15T04:43:12Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5405,
+   "title": "feat(o11y): add Grafana and stable VM endpoint",
+   "url": "https://github.com/OWASP/Nest/pull/5405",
+   "opened": "2026-08-11T07:14:08Z"
   }
  ]
 }
