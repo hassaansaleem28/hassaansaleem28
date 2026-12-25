@@ -1,86 +1,88 @@
-Heyy!  I'm Hassaan, a software engineer who works across the full stack for web and mobile, as well as on infrastructure and observability. Lately I've been exploring AI engineering. I follow AI news and research every day and try to build with what I learn.
- 
-I love knowing what happens behind the scenes, in systems and beyond. That's what got me reading about distributed systems, observability and microservices architecture, and now AI is on that list too.
- 
-These days I'm building observability for the AWS infrastructure behind [OWASP Nest](https://github.com/OWASP/Nest): reading, planning, building and enjoying it along the way. I'm also a mentor at Dev Weekends, where I did my first internship, and a final-year CS student at the University of Education, Lahore, Pakistan.
- 
-You can connect with me here:<br>
- 
-<div align="center">  
- 
-LinkedIn : [hassaansaleem28](https://www.linkedin.com/in/hassaansaleem28) · 𝕏 : [hassaanships](https://x.com/hassaanships) · Website : [hassaansaleem.engineer](https://hassaansaleem.engineer)
- 
-</div>
+<!-- The parts between start and end comments are written by scripts/build.mjs. Edit anything else by hand. -->
 
----
- 
-### Work in Open source
- 
-50 merged PRs to open-source projects across security, AI memory, observability, data engineering and beyond.
- 
-| Project | Stars | Forks | Merged | What I did |
-| :-- | :-: | :-: | :-: | :-- |
-| <a href="https://github.com/OWASP/Nest"><b>OWASP&nbsp;Nest</b></a> | <a href="https://github.com/OWASP/Nest/stargazers"><img src="https://img.shields.io/github/stars/OWASP/Nest?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/OWASP/Nest/forks"><img src="https://img.shields.io/github/forks/OWASP/Nest?style=flat&label=forks" height="24" alt="Forks"></a> | [28](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3AOWASP%2FNest) | Building the observability stack: OpenTelemetry metrics for the backend and frontend, VictoriaMetrics, Grafana dashboards, and custom metrics for RQ workers and project GitHub stats. Also hardened CI and infra: images pinned by digest, hadolint, actionlint, zizmor and ansible-lint, and private subnets with a NAT gateway for staging. |
-| <a href="https://github.com/withcoral/coral"><b>Coral</b></a> | <a href="https://github.com/withcoral/coral/stargazers"><img src="https://img.shields.io/github/stars/withcoral/coral?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/withcoral/coral/forks"><img src="https://img.shields.io/github/forks/withcoral/coral?style=flat&label=forks" height="24" alt="Forks"></a> | [7](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3Awithcoral%2Fcoral) | Added community data sources for Elasticsearch, Trino, Weaviate, InfluxDB, WooCommerce, CouchDB and CockroachDB. |
-| <a href="https://github.com/open-metadata/OpenMetadata"><b>OpenMetadata</b></a> | <a href="https://github.com/open-metadata/OpenMetadata/stargazers"><img src="https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/open-metadata/OpenMetadata/forks"><img src="https://img.shields.io/github/forks/open-metadata/OpenMetadata?style=flat&label=forks" height="24" alt="Forks"></a> | [3](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3Aopen-metadata%2FOpenMetadata) | Fixed Trino cross-database lineage for case-insensitive table names. Made cluster key constraints visible and editable in the UI, and fixed table selection and action anchoring. |
-| <a href="https://github.com/jenkins-infra/contributor-spotlight"><b>Jenkins</b></a> | <a href="https://github.com/jenkins-infra/contributor-spotlight/stargazers"><img src="https://img.shields.io/github/stars/jenkins-infra/contributor-spotlight?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/jenkins-infra/contributor-spotlight/forks"><img src="https://img.shields.io/github/forks/jenkins-infra/contributor-spotlight?style=flat&label=forks" height="24" alt="Forks"></a> | [3](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3Ajenkins-infra%2Fcontributor-spotlight) | Contributor Spotlight site. Removed a duplicate Gatsby plugin, extracted the ThankYouNote component, and updated social links. |
-| <a href="https://github.com/Tracer-Cloud/opensre"><b>OpenSRE</b></a> | <a href="https://github.com/Tracer-Cloud/opensre/stargazers"><img src="https://img.shields.io/github/stars/Tracer-Cloud/opensre?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/Tracer-Cloud/opensre/forks"><img src="https://img.shields.io/github/forks/Tracer-Cloud/opensre?style=flat&label=forks" height="24" alt="Forks"></a> | [2](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3ATracer-Cloud%2Fopensre) | Refactors in the OTLP parser and LLM auth handling. |
-| <a href="https://github.com/topoteretes/cognee-rs"><b>Cognee</b></a> | <a href="https://github.com/topoteretes/cognee-rs/stargazers"><img src="https://img.shields.io/github/stars/topoteretes/cognee-rs?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/topoteretes/cognee-rs/forks"><img src="https://img.shields.io/github/forks/topoteretes/cognee-rs?style=flat&label=forks" height="24" alt="Forks"></a> | [1](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3Atopoteretes%2Fcognee-rs) | Optimized embedding generation and engines in the Rust port of the agent memory layer. |
-| <a href="https://github.com/jaegertracing/jaeger"><b>Jaeger</b></a> | <a href="https://github.com/jaegertracing/jaeger/stargazers"><img src="https://img.shields.io/github/stars/jaegertracing/jaeger?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/jaegertracing/jaeger/forks"><img src="https://img.shields.io/github/forks/jaegertracing/jaeger?style=flat&label=forks" height="24" alt="Forks"></a> | [1](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3Ajaegertracing%2Fjaeger) | Fixed the Elasticsearch storage README's test command and broken links. |
-| <a href="https://github.com/amazon-braket/amazon-braket-sdk-python"><b>Amazon&nbsp;Braket</b></a> | <a href="https://github.com/amazon-braket/amazon-braket-sdk-python/stargazers"><img src="https://img.shields.io/github/stars/amazon-braket/amazon-braket-sdk-python?style=flat&label=stars" height="24" alt="Stars"></a> | <a href="https://github.com/amazon-braket/amazon-braket-sdk-python/forks"><img src="https://img.shields.io/github/forks/amazon-braket/amazon-braket-sdk-python?style=flat&label=forks" height="24" alt="Forks"></a> | [1](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Ahassaansaleem28%20repo%3Aamazon-braket%2Famazon-braket-sdk-python) | Completed the SDK cheat sheet with verified code snippets. |
- 
-<sub>+ 4 more in [SalmanDeveloperz/signoz-ai-sre](https://github.com/SalmanDeveloperz/signoz-ai-sre).</sub>
- 
----
- 
-### Projects I've built
- 
+<!-- header:start -->
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark-phone.svg?v=3ad8b596"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light-phone.svg?v=85b66e1e"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark.svg?v=bdd3eaaa"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light.svg?v=a28fe2d6" width="100%" alt="Muhammad Hassaan Saleem. I'm building observability for OWASP Nest, contributing to Jaeger, and falling in love with open source. Next stop: Forward Deployed Engineer."></picture></p>
+<p><a href="https://hassaansaleem.engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-site-dark.svg?v=519b1468"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-site-light.svg?v=2379bd4d" height="44" alt="hassaansaleem.engineer"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/hassaansaleem28"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-linkedin-dark.svg?v=ad3812ef"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-linkedin-light.svg?v=790fff52" height="44" alt="LinkedIn"></picture></a>&nbsp;<a href="https://x.com/hassaanships"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-x-dark.svg?v=fc08b080"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-x-light.svg?v=3833bdfe" height="44" alt="@hassaanships"></picture></a></p>
+<!-- header:end -->
+
+I'm Hassaan, a software engineer in Lahore. I like knowing what happens behind the scenes, which is how I ended up in distributed systems and observability, and lately in AI engineering.
+
+I'm in the final year of a CS degree, I mentor at Dev Weekends, and I'm open to work. This year I also won four WeMakeDevs hackathons.
+
+## Open source
+
+<!-- open-source:start -->
+**62 merged pull requests** in projects I don't own and [14 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Reduce redundant SearchForm renders](https://github.com/jaegertracing/jaeger-ui/pull/4869) in Jaeger, 19 December.
+
+<table>
+<tr>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/owasp-nest.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3AOWASP%2FNest">34&nbsp;merged</a></sub></td>
+<td width="742"><b><a href="https://github.com/OWASP/Nest">OWASP Nest</a></b><br>Metrics from the backend, frontend and workers with OpenTelemetry, stored in VictoriaMetrics and shown in Grafana. Also the move from Terraform to OpenTofu, and a stricter CI.</td>
+</tr>
+<tr>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/coral.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Awithcoral%2Fcoral">7&nbsp;merged</a></sub></td>
+<td width="742"><b><a href="https://github.com/withcoral/coral">Coral</a></b><br>Community data sources for Elasticsearch, Trino, Weaviate, InfluxDB, WooCommerce, CouchDB and CockroachDB.</td>
+</tr>
+<tr>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/jaeger.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Ajaegertracing%2Fjaeger%20repo%3Ajaegertracing%2Fjaeger-ui">5&nbsp;merged</a></sub></td>
+<td width="742"><b><a href="https://github.com/jaegertracing/jaeger">Jaeger</a></b><br>A flamegraph tooltip that follows the cursor, event filters that no longer collapse the panel, better tests, and Elasticsearch docs.</td>
+</tr>
+<tr>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/openmetadata.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Aopen-metadata%2FOpenMetadata">3&nbsp;merged</a></sub></td>
+<td width="742"><b><a href="https://github.com/open-metadata/OpenMetadata">OpenMetadata</a></b><br>Trino lineage across databases, and cluster keys you can see and edit in the UI.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="169" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/jenkins.webp" width="48" alt=""><br><sub><b>Jenkins</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Ajenkins-infra%2Fcontributor-spotlight">3&nbsp;merged</a></sub></td>
+<td width="169" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/switch.webp" width="48" alt=""><br><sub><b>Switch</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Asandbox-quantum%2Fswitch">2&nbsp;merged</a></sub></td>
+<td width="169" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/opensre.webp" width="48" alt=""><br><sub><b>OpenSRE</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3ATracer-Cloud%2Fopensre">2&nbsp;merged</a></sub></td>
+<td width="169" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/cognee.webp" width="48" alt=""><br><sub><b>Cognee</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Atopoteretes%2Fcognee-rs%20repo%3Atopoteretes%2Fcognee-community">1&nbsp;merged</a></sub></td>
+<td width="169" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/amazon-braket.webp" width="48" alt=""><br><sub><b>Amazon Braket</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Aamazon-braket%2Famazon-braket-sdk-python">1&nbsp;merged</a></sub></td>
+</tr>
+</table>
+
+<sub>Plus 4 in [signoz-ai-sre](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3ASalmanDeveloperz%2Fsignoz-ai-sre).</sub>
+<!-- open-source:end -->
+
+## Projects
+
 <table>
 <tr>
 <td width="50%" valign="top">
- 
-**[Gary](https://github.com/hassaansaleem28/gary)** &nbsp;<sub>`AI agent`</sub>
- 
-Answers questions about your company from a knowledge graph instead of text search. It pulls in Slack, Jira, Notion, GitHub and meeting notes, and tracks which decisions replaced which, so it can tell you what's true now, what used to be, and which docs are out of date.
- 
-<sub>Next.js · FalkorDB · Groq · MCP · [Live](https://heygary.vercel.app) · [Case study](https://hassaansaleem.engineer/gary)</sub>
- 
+<a href="https://github.com/hassaansaleem28/daybreak"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/projects/daybreak.webp" width="100%" alt="The Daybreak dashboard, showing one blocked upgrade and two that need more evidence"></a>
+<h3><a href="https://github.com/hassaansaleem28/daybreak">Daybreak</a></h3>
+<p>Checks Dependabot pull requests overnight and flags the ones that change how your app behaves, even when the build is green. It never merges anything itself.</p>
+<p><sub><b>TypeScript</b>, Node.js, Omega</sub></p>
 </td>
 <td width="50%" valign="top">
- 
-**[Spinneret](https://github.com/hassaansaleem28/spinneret)** &nbsp;<sub>`Lead intelligence`</sub>
- 
-Watches job posts, startup directories and changelogs for buying signals, then ranks companies by how likely they are to buy. When a scraper breaks, it scores the damage, writes its own repair and verifies the fix. One broken collector went from 20/100 to 97/100.
- 
-<sub>Next.js · SQLite · Bright Data · [Live](https://spinneret-pied.vercel.app) · [Case study](https://hassaansaleem.engineer/spinneret)</sub>
- 
+<a href="https://github.com/hassaansaleem28/gary"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/projects/gary.webp" width="100%" alt="Gary's landing page: Every company has a Gary. Ours never leaves."></a>
+<h3><a href="https://github.com/hassaansaleem28/gary">Gary</a></h3>
+<p>An AI agent for company knowledge. It knows what is true now, what used to be, and which docs are out of date, because it walks a graph of decisions. <a href="https://heygary.vercel.app">Try it</a> or read the <a href="https://hassaansaleem.engineer/gary">case study</a>.</p>
+<p><sub><b>Next.js</b>, FalkorDB, Groq, MCP</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
- 
-**[Learnix](https://github.com/hassaansaleem28/Learnix-LMS)** &nbsp;<sub>`LMS`</sub>
- 
-A learning platform for developers, with video courses, Stripe checkout, threaded Q&A and reviews, and live admin alerts over Socket.IO. The API uses Redis caching, refresh-token auth and rate limiting.
- 
-<sub>Next.js · Express · MongoDB · Redis · [Live](https://learnix-lms.vercel.app)</sub>
- 
+<a href="https://github.com/hassaansaleem28/spinneret"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/projects/spinneret.webp" width="100%" alt="The Spinneret home page with its three collectors drawn as nodes on a web"></a>
+<h3><a href="https://github.com/hassaansaleem28/spinneret">Spinneret</a></h3>
+<p>Finds companies that are about to buy. When one of its scrapers breaks, it writes its own repair and checks that the fix worked. <a href="https://spinneret-pied.vercel.app">Try it</a> or read the <a href="https://hassaansaleem.engineer/spinneret">case study</a>.</p>
+<p><sub><b>Next.js</b>, SQLite, Bright Data</sub></p>
 </td>
 <td width="50%" valign="top">
- 
-**[ShopO](https://github.com/hassaansaleem28/Multi-Vendor-Ecommerce-App)** &nbsp;<sub>`Marketplace`</sub>
- 
-A multi-vendor store where sellers run their own shops and buyers check out from several at once. It has Stripe payments, real-time buyer–seller chat, and seller tools for coupons, events, analytics and withdrawals.
- 
-<sub>React · Express · MongoDB · Socket.IO · [Live](https://multi-vendor-frontend-blond.vercel.app) · [Case study](https://hassaansaleem.engineer/multivendor-platform)</sub>
- 
+<a href="https://github.com/hassaansaleem28/backlog-swarm"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/projects/backlog-swarm.webp" width="100%" alt="The Backlog Swarm page: Your maintenance backlog, cleared by a swarm. Verified by a rival."></a>
+<h3><a href="https://github.com/hassaansaleem28/backlog-swarm">Backlog Swarm</a></h3>
+<p>One chat message sends AI agents to upgrade vulnerable packages across your repos. An agent from a rival vendor re-runs every patch before you approve it. <a href="https://hassaansaleem28.github.io/backlog-swarm/#replay">Watch a real run</a>.</p>
+<p><sub><b>Python</b>, Switch</sub></p>
 </td>
 </tr>
 </table>
 
-More on my site: [hassaansaleem.engineer](https://hassaansaleem.engineer/projects).
- 
- 
----
- 
-<img src="./assets/banner.jpg" width="100%" alt="">
+Earlier work: [Learnix](https://github.com/hassaansaleem28/Learnix-LMS), a learning platform, and [ShopO](https://github.com/hassaansaleem28/Multi-Vendor-Ecommerce-App), a multi-vendor store. The rest is on [my site](https://hassaansaleem.engineer/projects).
+
+## Stack
+
+<!-- stack:start -->
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/stack-dark-phone.svg?v=d7ae5d4d"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/stack-light-phone.svg?v=26a19c8e"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/stack-dark.svg?v=d123070d"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/stack-light.svg?v=eaf51b54" width="100%" alt="Languages: TypeScript, JavaScript, Python, Java, C++. Web: React, Next.js, Node.js, Express, NestJS, Django. Observability: OpenTelemetry, Grafana, VictoriaMetrics. Infrastructure: Docker, AWS, Terraform, OpenTofu, GitHub Actions. Data: PostgreSQL, MongoDB, Redis."></picture></p>
+<!-- stack:end -->

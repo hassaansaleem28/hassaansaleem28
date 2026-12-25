@@ -1,0 +1,600 @@
+{
+ "merged": [
+  {
+   "repo": "OWASP/Nest",
+   "number": 6193,
+   "title": "Fix OpenTofu deprecation warnings in S3 bucket outputs",
+   "url": "https://github.com/OWASP/Nest/pull/6193",
+   "opened": "2026-12-18T14:58:32Z",
+   "merged": "2026-12-18T17:14:15Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 6104,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/6104",
+   "opened": "2026-12-13T14:39:29Z",
+   "merged": "2026-12-14T18:16:05Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5977,
+   "title": "Migrate from Terraform to OpenTofu",
+   "url": "https://github.com/OWASP/Nest/pull/5977",
+   "opened": "2026-12-03T10:19:15Z",
+   "merged": "2026-12-18T01:17:17Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 4869,
+   "title": "perf(tests): Reduce redundant SearchForm renders",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4869",
+   "opened": "2026-11-30T12:51:44Z",
+   "merged": "2026-12-19T03:36:57Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 4868,
+   "title": "test(plexus): Cover Graphviz plain output parsing",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4868",
+   "opened": "2026-11-30T11:47:51Z",
+   "merged": "2026-12-05T15:30:04Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5920,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5920",
+   "opened": "2026-11-28T16:48:16Z",
+   "merged": "2026-11-28T19:30:52Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 4846,
+   "title": "fix(trace): Prevent event filters toggling accordion",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4846",
+   "opened": "2026-11-26T06:50:07Z",
+   "merged": "2026-11-29T15:49:13Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5868,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5868",
+   "opened": "2026-11-20T19:22:24Z",
+   "merged": "2026-11-22T20:43:23Z"
+  },
+  {
+   "repo": "sandbox-quantum/switch",
+   "number": 1717,
+   "title": "feat(connections): add the Supabase connection",
+   "url": "https://github.com/sandbox-quantum/switch/pull/1717",
+   "opened": "2026-11-07T11:56:26Z",
+   "merged": "2026-12-04T02:30:35Z"
+  },
+  {
+   "repo": "sandbox-quantum/switch",
+   "number": 1679,
+   "title": "feat(connections): add the Notion connection",
+   "url": "https://github.com/sandbox-quantum/switch/pull/1679",
+   "opened": "2026-11-07T06:53:22Z",
+   "merged": "2026-11-12T08:02:15Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 4661,
+   "title": "fix(flamegraph): Move tooltip with the cursor",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4661",
+   "opened": "2026-10-26T12:13:45Z",
+   "merged": "2026-11-13T00:13:47Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5738,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5738",
+   "opened": "2026-10-22T11:53:18Z",
+   "merged": "2026-10-22T21:27:58Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5610,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5610",
+   "opened": "2026-09-19T08:08:32Z",
+   "merged": "2026-09-19T17:49:36Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5500,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5500",
+   "opened": "2026-09-01T11:46:02Z",
+   "merged": "2026-09-01T18:17:35Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5432,
+   "title": "feat(infra): Enable NAT gateway for staging & use private subnets",
+   "url": "https://github.com/OWASP/Nest/pull/5432",
+   "opened": "2026-08-16T07:52:37Z",
+   "merged": "2026-08-22T21:04:22Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5424,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5424",
+   "opened": "2026-08-14T18:23:09Z",
+   "merged": "2026-08-14T19:00:03Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 4723,
+   "title": "refactor: StrEnums for LLM auth kinds",
+   "url": "https://github.com/Tracer-Cloud/opensre/pull/4723",
+   "opened": "2026-08-04T17:04:56Z",
+   "merged": "2026-08-09T06:56:15Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5341,
+   "title": "feat(o11y): add o11y terraform module for VM",
+   "url": "https://github.com/OWASP/Nest/pull/5341",
+   "opened": "2026-07-31T13:54:51Z",
+   "merged": "2026-11-22T20:39:16Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 4566,
+   "title": "refactor(o11y): spell out _MS duration constants in otlp_parser (SM-66)",
+   "url": "https://github.com/Tracer-Cloud/opensre/pull/4566",
+   "opened": "2026-07-30T10:02:44Z",
+   "merged": "2026-07-30T19:48:25Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5322,
+   "title": "Sync feature/o11y",
+   "url": "https://github.com/OWASP/Nest/pull/5322",
+   "opened": "2026-07-29T06:12:16Z",
+   "merged": "2026-07-29T15:45:07Z"
+  },
+  {
+   "repo": "SalmanDeveloperz/signoz-ai-sre",
+   "number": 7,
+   "title": "fix errors",
+   "url": "https://github.com/SalmanDeveloperz/signoz-ai-sre/pull/7",
+   "opened": "2026-07-26T06:24:01Z",
+   "merged": "2026-07-26T06:24:18Z"
+  },
+  {
+   "repo": "SalmanDeveloperz/signoz-ai-sre",
+   "number": 6,
+   "title": "watcher: wire the real remediation loop (diagnose → safety → apply → incident)",
+   "url": "https://github.com/SalmanDeveloperz/signoz-ai-sre/pull/6",
+   "opened": "2026-07-25T10:56:01Z",
+   "merged": "2026-07-26T02:39:02Z"
+  },
+  {
+   "repo": "SalmanDeveloperz/signoz-ai-sre",
+   "number": 3,
+   "title": "Add watcher-service: webhook + status skeleton, verified in SigNoz",
+   "url": "https://github.com/SalmanDeveloperz/signoz-ai-sre/pull/3",
+   "opened": "2026-07-24T07:49:58Z",
+   "merged": "2026-07-24T12:20:18Z"
+  },
+  {
+   "repo": "SalmanDeveloperz/signoz-ai-sre",
+   "number": 2,
+   "title": "SigNoz stack + docker-compose wiring",
+   "url": "https://github.com/SalmanDeveloperz/signoz-ai-sre/pull/2",
+   "opened": "2026-07-24T06:43:31Z",
+   "merged": "2026-07-24T07:48:34Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5272,
+   "title": "feat(o11y): add RQ worker custom metrics",
+   "url": "https://github.com/OWASP/Nest/pull/5272",
+   "opened": "2026-07-22T07:56:22Z",
+   "merged": "2026-07-31T00:40:48Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger",
+   "number": 9033,
+   "title": "docs(es): Fix Elasticsearch storage README test command and broken links",
+   "url": "https://github.com/jaegertracing/jaeger/pull/9033",
+   "opened": "2026-07-18T13:33:30Z",
+   "merged": "2026-08-01T21:34:20Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5214,
+   "title": "feat(o11y): export project GitHub stats to VictoriaMetrics with history",
+   "url": "https://github.com/OWASP/Nest/pull/5214",
+   "opened": "2026-07-17T13:11:31Z",
+   "merged": "2026-07-31T00:39:04Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5200,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5200",
+   "opened": "2026-07-15T06:40:26Z",
+   "merged": "2026-07-15T15:12:59Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5109,
+   "title": "feat(o11y): add grafana with VM datasource & dashboard",
+   "url": "https://github.com/OWASP/Nest/pull/5109",
+   "opened": "2026-07-01T10:31:12Z",
+   "merged": "2026-07-13T00:41:06Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5089,
+   "title": "fix(o11y): Isolate o11y volumes from main",
+   "url": "https://github.com/OWASP/Nest/pull/5089",
+   "opened": "2026-06-29T16:00:04Z",
+   "merged": "2026-07-01T02:07:26Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5086,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/5086",
+   "opened": "2026-06-29T10:40:52Z",
+   "merged": "2026-06-29T15:12:49Z"
+  },
+  {
+   "repo": "topoteretes/cognee-rs",
+   "number": 34,
+   "title": "Perf: Optimize embeddings generation & engines",
+   "url": "https://github.com/topoteretes/cognee-rs/pull/34",
+   "opened": "2026-06-29T10:35:12Z",
+   "merged": "2026-07-01T17:34:51Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5075,
+   "title": "feat(o11y): Instrument frontend with Otel metrics",
+   "url": "https://github.com/OWASP/Nest/pull/5075",
+   "opened": "2026-06-28T11:28:24Z",
+   "merged": "2026-06-29T03:45:14Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5051,
+   "title": "tests: group o11y tests under classes",
+   "url": "https://github.com/OWASP/Nest/pull/5051",
+   "opened": "2026-06-26T02:27:27Z",
+   "merged": "2026-06-26T04:25:57Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5029,
+   "title": "feat(o11y): Instrument backend with Otel metrics",
+   "url": "https://github.com/OWASP/Nest/pull/5029",
+   "opened": "2026-06-23T17:54:02Z",
+   "merged": "2026-06-26T01:21:00Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4999,
+   "title": "Add single node VictoriaMetrics locally",
+   "url": "https://github.com/OWASP/Nest/pull/4999",
+   "opened": "2026-06-20T18:20:09Z",
+   "merged": "2026-06-22T01:49:05Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4929,
+   "title": "Migrate lighthouse workflow to arm64",
+   "url": "https://github.com/OWASP/Nest/pull/4929",
+   "opened": "2026-06-15T07:17:48Z",
+   "merged": "2026-06-15T16:14:13Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4855,
+   "title": "feat: add actionlint/zizmor for workflow file linting",
+   "url": "https://github.com/OWASP/Nest/pull/4855",
+   "opened": "2026-06-08T05:31:22Z",
+   "merged": "2026-06-08T23:04:49Z"
+  },
+  {
+   "repo": "amazon-braket/amazon-braket-sdk-python",
+   "number": 1279,
+   "title": "feat: complete the Braket SDK cheat sheet with verified snippets",
+   "url": "https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1279",
+   "opened": "2026-06-04T14:46:13Z",
+   "merged": "2026-06-16T22:20:35Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 1050,
+   "title": "feat(sources/community/cockroachdb): add CockroachDB community source",
+   "url": "https://github.com/withcoral/coral/pull/1050",
+   "opened": "2026-05-29T18:45:35Z",
+   "merged": "2026-06-02T09:56:05Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 1049,
+   "title": "feat(sources/community/couchdb): add CouchDB community source",
+   "url": "https://github.com/withcoral/coral/pull/1049",
+   "opened": "2026-05-29T18:45:32Z",
+   "merged": "2026-05-31T16:49:05Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4785,
+   "title": "feat: migrate frontend pnpm to v11",
+   "url": "https://github.com/OWASP/Nest/pull/4785",
+   "opened": "2026-05-28T17:49:36Z",
+   "merged": "2026-05-31T00:32:27Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4777,
+   "title": "feat: pin docker base images by digest",
+   "url": "https://github.com/OWASP/Nest/pull/4777",
+   "opened": "2026-05-27T17:42:48Z",
+   "merged": "2026-05-28T00:00:52Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 638,
+   "title": "feat(sources/community/woocommerce): add WooCommerce community source",
+   "url": "https://github.com/withcoral/coral/pull/638",
+   "opened": "2026-05-20T06:25:46Z",
+   "merged": "2026-05-25T09:21:38Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 623,
+   "title": "feat(sources/community/influxdb): add InfluxDB community source",
+   "url": "https://github.com/withcoral/coral/pull/623",
+   "opened": "2026-05-19T15:47:14Z",
+   "merged": "2026-05-24T14:17:47Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 574,
+   "title": "feat(sources/community/weaviate): add Weaviate community source",
+   "url": "https://github.com/withcoral/coral/pull/574",
+   "opened": "2026-05-18T13:16:25Z",
+   "merged": "2026-05-18T18:42:40Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 549,
+   "title": "feat(sources/community/trino): add Trino community source",
+   "url": "https://github.com/withcoral/coral/pull/549",
+   "opened": "2026-05-17T03:51:29Z",
+   "merged": "2026-05-18T13:44:03Z"
+  },
+  {
+   "repo": "withcoral/coral",
+   "number": 518,
+   "title": "feat(sources/community/elasticsearch): add Elasticsearch community source",
+   "url": "https://github.com/withcoral/coral/pull/518",
+   "opened": "2026-05-16T10:29:13Z",
+   "merged": "2026-05-18T18:51:47Z"
+  },
+  {
+   "repo": "open-metadata/OpenMetadata",
+   "number": 27495,
+   "title": "Fixes #27419: Trino cross-database lineage for case-insensitive table names",
+   "url": "https://github.com/open-metadata/OpenMetadata/pull/27495",
+   "opened": "2026-04-17T18:00:06Z",
+   "merged": "2026-04-24T05:42:14Z"
+  },
+  {
+   "repo": "open-metadata/OpenMetadata",
+   "number": 27286,
+   "title": "Fixes #27239: Show and edit Cluster Key table constraints in UI",
+   "url": "https://github.com/open-metadata/OpenMetadata/pull/27286",
+   "opened": "2026-04-11T18:22:42Z",
+   "merged": "2026-04-14T10:28:03Z"
+  },
+  {
+   "repo": "open-metadata/OpenMetadata",
+   "number": 27225,
+   "title": "Fixes #26424: prevent table text selection turn white & anchor table actions to active cell",
+   "url": "https://github.com/open-metadata/OpenMetadata/pull/27225",
+   "opened": "2026-04-10T05:42:54Z",
+   "merged": "2026-04-17T05:36:42Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4502,
+   "title": "feat(infra): add ECS container health checks",
+   "url": "https://github.com/OWASP/Nest/pull/4502",
+   "opened": "2026-04-05T07:22:43Z",
+   "merged": "2026-04-11T02:11:18Z"
+  },
+  {
+   "repo": "jenkins-infra/contributor-spotlight",
+   "number": 548,
+   "title": "fix: remove duplicate gatsby-transformer-asciidoc plugin",
+   "url": "https://github.com/jenkins-infra/contributor-spotlight/pull/548",
+   "opened": "2026-03-12T07:36:56Z",
+   "merged": "2026-04-03T12:35:26Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4232,
+   "title": "docs: add README header badges (DeepWiki + ReadTheDocs)",
+   "url": "https://github.com/OWASP/Nest/pull/4232",
+   "opened": "2026-03-10T16:45:10Z",
+   "merged": "2026-03-10T22:09:32Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4075,
+   "title": "docs: add/improve overview pgs for backend, frontend, schema, & SDKs",
+   "url": "https://github.com/OWASP/Nest/pull/4075",
+   "opened": "2026-02-25T16:46:15Z",
+   "merged": "2026-03-04T00:28:17Z"
+  },
+  {
+   "repo": "jenkins-infra/contributor-spotlight",
+   "number": 520,
+   "title": "fix twitter link to x.com",
+   "url": "https://github.com/jenkins-infra/contributor-spotlight/pull/520",
+   "opened": "2026-02-22T19:03:27Z",
+   "merged": "2026-02-23T12:41:25Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 4002,
+   "title": "feat: add hadolint for dockerfiles",
+   "url": "https://github.com/OWASP/Nest/pull/4002",
+   "opened": "2026-02-19T18:18:11Z",
+   "merged": "2026-02-21T03:50:58Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 3998,
+   "title": "feat: Add bmake pre-commit hook",
+   "url": "https://github.com/OWASP/Nest/pull/3998",
+   "opened": "2026-02-18T18:26:40Z",
+   "merged": "2026-02-19T20:56:22Z"
+  },
+  {
+   "repo": "jenkins-infra/contributor-spotlight",
+   "number": 509,
+   "title": "refactor: extract ThankYouNote component from index page",
+   "url": "https://github.com/jenkins-infra/contributor-spotlight/pull/509",
+   "opened": "2026-02-15T17:09:42Z",
+   "merged": "2026-03-11T14:10:35Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 3848,
+   "title": "fix(proxy): pin nginx and certbot images",
+   "url": "https://github.com/OWASP/Nest/pull/3848",
+   "opened": "2026-02-08T10:10:54Z",
+   "merged": "2026-02-09T20:52:45Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 3796,
+   "title": "CI: Add ansible-lint workflow for Ansible playbooks",
+   "url": "https://github.com/OWASP/Nest/pull/3796",
+   "opened": "2026-02-06T03:17:17Z",
+   "merged": "2026-02-09T04:43:11Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 3678,
+   "title": "refactor(ci): standardize security scans via Makefile targets",
+   "url": "https://github.com/OWASP/Nest/pull/3678",
+   "opened": "2026-01-30T08:00:34Z",
+   "merged": "2026-02-05T06:47:44Z"
+  }
+ ],
+ "open": [
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 5027,
+   "title": "ci(release): Add SLSA build provenance to release artifacts",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5027",
+   "opened": "2026-12-14T00:00:00Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 6343,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/6343",
+   "opened": "2026-12-24T00:00:00Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 6340,
+   "title": "Simplify S3 integration tests using OpenTofu dynamic prevent_destroy",
+   "url": "https://github.com/OWASP/Nest/pull/6340",
+   "opened": "2026-12-24T00:00:00Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger",
+   "number": 10651,
+   "title": "fix(clickhouse): Exclude upper bound of trace and span searches",
+   "url": "https://github.com/jaegertracing/jaeger/pull/10651",
+   "opened": "2026-12-24T00:00:00Z"
+  },
+  {
+   "repo": "Apicurio/apicurio-registry",
+   "number": 11486,
+   "title": "fix(perf-tests): raise PostgreSQL max_connections and fix build commands",
+   "url": "https://github.com/Apicurio/apicurio-registry/pull/11486",
+   "opened": "2026-11-25T00:00:00Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger",
+   "number": 10534,
+   "title": "feat(query): Surface trace truncation flag from QueryService and MCP tools",
+   "url": "https://github.com/jaegertracing/jaeger/pull/10534",
+   "opened": "2026-12-17T00:00:00Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 5066,
+   "title": "feat(timeline): Add custom attribute columns",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5066",
+   "opened": "2026-12-19T00:00:00Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5405,
+   "title": "feat(o11y): add Grafana and stable VM endpoint",
+   "url": "https://github.com/OWASP/Nest/pull/5405",
+   "opened": "2026-08-11T00:00:00Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 4895,
+   "title": "fix(graph): Show span links in Trace Graph",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/4895",
+   "opened": "2026-12-02T00:00:00Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger",
+   "number": 10432,
+   "title": "feat(es): Support link.traceID and link.spanID",
+   "url": "https://github.com/jaegertracing/jaeger/pull/10432",
+   "opened": "2026-12-11T00:00:00Z"
+  },
+  {
+   "repo": "OWASP/Nest",
+   "number": 5928,
+   "title": "Add Agents.md",
+   "url": "https://github.com/OWASP/Nest/pull/5928",
+   "opened": "2026-11-29T00:00:00Z"
+  },
+  {
+   "repo": "topoteretes/cognee-community",
+   "number": 390,
+   "title": "feat(connector): add monday.com data-source connector",
+   "url": "https://github.com/topoteretes/cognee-community/pull/390",
+   "opened": "2026-10-15T00:00:00Z"
+  },
+  {
+   "repo": "topoteretes/cognee-community",
+   "number": 391,
+   "title": "feat(connector): add Snowflake data-source connector",
+   "url": "https://github.com/topoteretes/cognee-community/pull/391",
+   "opened": "2026-10-15T00:00:00Z"
+  },
+  {
+   "repo": "topoteretes/cognee-community",
+   "number": 392,
+   "title": "feat(connector): add Databricks data-source connector",
+   "url": "https://github.com/topoteretes/cognee-community/pull/392",
+   "opened": "2026-10-15T05:03:42Z"
+  }
+ ]
+}

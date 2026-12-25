@@ -1,0 +1,51 @@
+{
+  "user": "hassaansaleem28",
+  "name": "Muhammad Hassaan Saleem",
+  "line": "I'm building observability for OWASP Nest, contributing to Jaeger, and falling in love with open source.\nNext stop: Forward Deployed Engineer.",
+  "links": [
+    { "icon": "site", "label": "hassaansaleem.engineer", "url": "https://hassaansaleem.engineer" },
+    { "icon": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/hassaansaleem28" },
+    { "icon": "x", "label": "@hassaanships", "url": "https://x.com/hassaanships" }
+  ],
+  "featured": [
+    {
+      "name": "OWASP Nest",
+      "logo": "owasp-nest",
+      "repos": ["OWASP/Nest"],
+      "did": "Metrics from the backend, frontend and workers with OpenTelemetry, stored in VictoriaMetrics and shown in Grafana. Also the move from Terraform to OpenTofu, and a stricter CI."
+    },
+    {
+      "name": "Jaeger",
+      "logo": "jaeger",
+      "repos": ["jaegertracing/jaeger", "jaegertracing/jaeger-ui"],
+      "did": "A flamegraph tooltip that follows the cursor, event filters that no longer collapse the panel, better tests, and Elasticsearch docs."
+    },
+    {
+      "name": "Coral",
+      "logo": "coral",
+      "repos": ["withcoral/coral"],
+      "did": "Community data sources for Elasticsearch, Trino, Weaviate, InfluxDB, WooCommerce, CouchDB and CockroachDB."
+    },
+    {
+      "name": "OpenMetadata",
+      "logo": "openmetadata",
+      "repos": ["open-metadata/OpenMetadata"],
+      "did": "Trino lineage across databases, and cluster keys you can see and edit in the UI."
+    }
+  ],
+  "more": [
+    { "name": "Jenkins", "logo": "jenkins", "repos": ["jenkins-infra/contributor-spotlight"] },
+    { "name": "Switch", "logo": "switch", "repos": ["sandbox-quantum/switch"] },
+    { "name": "OpenSRE", "logo": "opensre", "repos": ["Tracer-Cloud/opensre"] },
+    { "name": "Cognee", "logo": "cognee", "repos": ["topoteretes/cognee-rs", "topoteretes/cognee-community"] },
+    { "name": "Amazon Braket", "logo": "amazon-braket", "repos": ["amazon-braket/amazon-braket-sdk-python"] }
+  ],
+  "stack": {
+    "Languages": ["typescript", "javascript", "python", "java", "cplusplus"],
+    "Web": ["react", "nextjs", "nodejs", "express", "nestjs", "django"],
+    "Observability": ["opentelemetry", "grafana", "victoriametrics"],
+    "Infrastructure": ["docker", "aws", "terraform", "opentofu", "githubactions"],
+    "Data": ["postgresql", "mongodb", "redis"]
+  },
+  "skipInLatest": "^sync\\b"
+}
