@@ -2,11 +2,27 @@
  "merged": [
   {
    "repo": "OWASP/Nest",
+   "number": 6343,
+   "title": "Sync feature/o11y with main",
+   "url": "https://github.com/OWASP/Nest/pull/6343",
+   "opened": "2026-12-24T09:32:15Z",
+   "merged": "2026-12-27T01:56:54Z"
+  },
+  {
+   "repo": "OWASP/Nest",
    "number": 6193,
    "title": "Fix OpenTofu deprecation warnings in S3 bucket outputs",
    "url": "https://github.com/OWASP/Nest/pull/6193",
    "opened": "2026-12-18T14:58:32Z",
    "merged": "2026-12-18T17:14:15Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 5027,
+   "title": "ci(release): Add SLSA build provenance to release artifacts",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5027",
+   "opened": "2026-12-14T16:24:35Z",
+   "merged": "2026-12-26T16:17:11Z"
   },
   {
    "repo": "OWASP/Nest",
@@ -500,13 +516,6 @@
  "open": [
   {
    "repo": "OWASP/Nest",
-   "number": 6343,
-   "title": "Sync feature/o11y with main",
-   "url": "https://github.com/OWASP/Nest/pull/6343",
-   "opened": "2026-12-24T09:32:15Z"
-  },
-  {
-   "repo": "OWASP/Nest",
    "number": 6340,
    "title": "Simplify S3 integration tests using OpenTofu dynamic prevent_destroy",
    "url": "https://github.com/OWASP/Nest/pull/6340",
@@ -532,13 +541,6 @@
    "title": "feat(query): Surface trace truncation flag from QueryService and MCP tools",
    "url": "https://github.com/jaegertracing/jaeger/pull/10534",
    "opened": "2026-12-17T05:11:42Z"
-  },
-  {
-   "repo": "jaegertracing/jaeger-ui",
-   "number": 5027,
-   "title": "ci(release): Add SLSA build provenance to release artifacts",
-   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5027",
-   "opened": "2026-12-14T16:24:35Z"
   },
   {
    "repo": "jaegertracing/jaeger",

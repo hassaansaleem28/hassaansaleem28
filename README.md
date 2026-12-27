@@ -1,7 +1,7 @@
 <!-- The parts between start and end comments are written by scripts/build.mjs. Edit anything else by hand. -->
 
 <!-- header:start -->
-<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark-phone.svg?v=90834958"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light-phone.svg?v=996f6216"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark.svg?v=f05367e3"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light.svg?v=02e8ed56" width="100%" alt="Muhammad Hassaan Saleem. I'm building observability for OWASP Nest, contributing to Jaeger, and falling in love with open source. Next stop: Forward Deployed Engineer."></picture></p>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark-phone.svg?v=b6303757"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light-phone.svg?v=db3e06e7"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark.svg?v=73548a05"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light.svg?v=5c9f88d0" width="100%" alt="Muhammad Hassaan Saleem. I'm building observability for OWASP Nest, contributing to Jaeger, and falling in love with open source. Next stop: Forward Deployed Engineer."></picture></p>
 <p><a href="https://hassaansaleem.engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-site-dark.svg?v=519b1468"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-site-light.svg?v=2379bd4d" height="44" alt="hassaansaleem.engineer"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/hassaansaleem28"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-linkedin-dark.svg?v=ad3812ef"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-linkedin-light.svg?v=790fff52" height="44" alt="LinkedIn"></picture></a>&nbsp;<a href="https://x.com/hassaanships"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-x-dark.svg?v=fc08b080"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-x-light.svg?v=3833bdfe" height="44" alt="@hassaanships"></picture></a></p>
 <!-- header:end -->
 
@@ -12,11 +12,11 @@ I'm in the final year of a CS degree, I mentor at Dev Weekends, and I'm open to 
 ## Open source
 
 <!-- open-source:start -->
-**62 merged pull requests** in projects I don't own and [14 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Reduce redundant SearchForm renders](https://github.com/jaegertracing/jaeger-ui/pull/4869) in Jaeger, 19 December.
+**64 merged pull requests** in projects I don't own and [12 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Add SLSA build provenance to release artifacts](https://github.com/jaegertracing/jaeger-ui/pull/5027) in Jaeger, 26 December.
 
 <table>
 <tr>
-<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/owasp-nest.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3AOWASP%2FNest">34&nbsp;merged</a></sub></td>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/owasp-nest.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3AOWASP%2FNest">35&nbsp;merged</a></sub></td>
 <td width="742"><b><a href="https://github.com/OWASP/Nest">OWASP Nest</a></b><br>Metrics from the backend, frontend and workers with OpenTelemetry, stored in VictoriaMetrics and shown in Grafana. Also the move from Terraform to OpenTofu, and a stricter CI.</td>
 </tr>
 <tr>
@@ -24,7 +24,7 @@ I'm in the final year of a CS degree, I mentor at Dev Weekends, and I'm open to 
 <td width="742"><b><a href="https://github.com/withcoral/coral">Coral</a></b><br>Community data sources for Elasticsearch, Trino, Weaviate, InfluxDB, WooCommerce, CouchDB and CockroachDB.</td>
 </tr>
 <tr>
-<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/jaeger.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Ajaegertracing%2Fjaeger%20repo%3Ajaegertracing%2Fjaeger-ui">5&nbsp;merged</a></sub></td>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/jaeger.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Ajaegertracing%2Fjaeger%20repo%3Ajaegertracing%2Fjaeger-ui">6&nbsp;merged</a></sub></td>
 <td width="742"><b><a href="https://github.com/jaegertracing/jaeger">Jaeger</a></b><br>A flamegraph tooltip that follows the cursor, event filters that no longer collapse the panel, better tests, and Elasticsearch docs.</td>
 </tr>
 <tr>
