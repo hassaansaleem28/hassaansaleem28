@@ -2,7 +2,8 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "23 1 * * *" # 06:23 in Lahore
+    # Every hour, because GitHub can start a scheduled run hours late or skip it. Nothing is committed unless something changed.
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

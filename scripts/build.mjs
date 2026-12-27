@@ -43,7 +43,9 @@ const nameOf = (repo) => known.get(repo)?.name ?? repo.split("/")[1];
 const prs = [...data.merged]
   .sort((a, b) => a.merged.localeCompare(b.merged));
 // The bars on the banner: merged pull requests in each of the last six 30-day stretches, newest last.
-const now = process.env.PROFILE_NOW ? +new Date(process.env.PROFILE_NOW) : Date.now();
+// Counted from the end of today, so hourly runs don't move them during the day.
+const today = process.env.PROFILE_NOW ? +new Date(process.env.PROFILE_NOW) : Date.now();
+const now = Math.ceil(today / 86_400_000) * 86_400_000;
 const bars = Array(6).fill(0);
 for (const p of prs) {
   const ago = Math.floor((now - new Date(p.merged)) / (30 * 86_400_000));

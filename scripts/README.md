@@ -1,6 +1,6 @@
 # How the profile updates itself
 
-A GitHub Action runs `build.mjs` every morning. It asks the GitHub API for every pull request I opened on a public repo I don't own, redraws the banner, and rewrites the parts of the main README between `start` and `end` comments. It only commits when something changed.
+A GitHub Action runs `build.mjs` every hour. It asks the GitHub API for every pull request I opened on a public repo I don't own, redraws the banner, and rewrites the parts of the main README between `start` and `end` comments. It only commits when something changed.
 
 | To change | Edit |
 | :-- | :-- |
