@@ -12,7 +12,7 @@ I'm in the final year of a CS degree, I mentor at Dev Weekends, and I'm open to 
 ## Open source
 
 <!-- open-source:start -->
-**64 merged pull requests** in projects I don't own and [12 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Add SLSA build provenance to release artifacts](https://github.com/jaegertracing/jaeger-ui/pull/5027) in Jaeger, 26 December.
+**64 merged pull requests** in projects I don't own and [13 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Add SLSA build provenance to release artifacts](https://github.com/jaegertracing/jaeger-ui/pull/5027) in Jaeger, 26 December.
 
 <table>
 <tr>
