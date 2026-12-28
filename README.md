@@ -1,7 +1,7 @@
 <!-- The parts between start and end comments are written by scripts/build.mjs. Edit anything else by hand. -->
 
 <!-- header:start -->
-<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark-phone.svg?v=0c36f517"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light-phone.svg?v=e555abd4"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark.svg?v=f4275ebe"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light.svg?v=235b2137" width="100%" alt="Muhammad Hassaan Saleem. I'm building observability for OWASP Nest, contributing to Jaeger, and falling in love with open source. Next stop: Forward Deployed Engineer."></picture></p>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark-phone.svg?v=08bea558"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light-phone.svg?v=73629403"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-dark.svg?v=1ee9251f"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/banner-light.svg?v=0f2d2da3" width="100%" alt="Muhammad Hassaan Saleem. I'm building observability for OWASP Nest, contributing to Jaeger, and falling in love with open source. Next stop: Forward Deployed Engineer."></picture></p>
 <p><a href="https://hassaansaleem.engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-site-dark.svg?v=519b1468"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-site-light.svg?v=2379bd4d" height="44" alt="hassaansaleem.engineer"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/hassaansaleem28"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-linkedin-dark.svg?v=ad3812ef"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-linkedin-light.svg?v=790fff52" height="44" alt="LinkedIn"></picture></a>&nbsp;<a href="https://x.com/hassaanships"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-x-dark.svg?v=fc08b080"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/profile/link-x-light.svg?v=3833bdfe" height="44" alt="@hassaanships"></picture></a></p>
 <!-- header:end -->
 
@@ -12,7 +12,7 @@ I'm in the final year of a CS degree, I mentor at Dev Weekends, and I'm open to 
 ## Open source
 
 <!-- open-source:start -->
-**64 merged pull requests** in projects I don't own and [13 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Add SLSA build provenance to release artifacts](https://github.com/jaegertracing/jaeger-ui/pull/5027) in Jaeger, 26 December.
+**66 merged pull requests** in projects I don't own and [13 more in review](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Ahassaansaleem28%20is%3Aopen%20-user%3Ahassaansaleem28). The latest is [Cover LayoutManager and worker](https://github.com/jaegertracing/jaeger-ui/pull/5174) in Jaeger, 28 December.
 
 <table>
 <tr>
@@ -20,12 +20,12 @@ I'm in the final year of a CS degree, I mentor at Dev Weekends, and I'm open to 
 <td width="742"><b><a href="https://github.com/OWASP/Nest">OWASP Nest</a></b><br>Metrics from the backend, frontend and workers with OpenTelemetry, stored in VictoriaMetrics and shown in Grafana. Also the move from Terraform to OpenTofu, and a stricter CI.</td>
 </tr>
 <tr>
-<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/coral.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Awithcoral%2Fcoral">7&nbsp;merged</a></sub></td>
-<td width="742"><b><a href="https://github.com/withcoral/coral">Coral</a></b><br>Community data sources for Elasticsearch, Trino, Weaviate, InfluxDB, WooCommerce, CouchDB and CockroachDB.</td>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/jaeger.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Ajaegertracing%2Fjaeger%20repo%3Ajaegertracing%2Fjaeger-ui">8&nbsp;merged</a></sub></td>
+<td width="742"><b><a href="https://github.com/jaegertracing/jaeger">Jaeger</a></b><br>A flamegraph tooltip that follows the cursor, event filters that no longer collapse the panel, better tests, and Elasticsearch docs.</td>
 </tr>
 <tr>
-<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/jaeger.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Ajaegertracing%2Fjaeger%20repo%3Ajaegertracing%2Fjaeger-ui">6&nbsp;merged</a></sub></td>
-<td width="742"><b><a href="https://github.com/jaegertracing/jaeger">Jaeger</a></b><br>A flamegraph tooltip that follows the cursor, event filters that no longer collapse the panel, better tests, and Elasticsearch docs.</td>
+<td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/coral.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Awithcoral%2Fcoral">7&nbsp;merged</a></sub></td>
+<td width="742"><b><a href="https://github.com/withcoral/coral">Coral</a></b><br>Community data sources for Elasticsearch, Trino, Weaviate, InfluxDB, WooCommerce, CouchDB and CockroachDB.</td>
 </tr>
 <tr>
 <td width="104" align="center"><img src="https://raw.githubusercontent.com/hassaansaleem28/hassaansaleem28/main/assets/logos/openmetadata.webp" width="48" alt=""><br><sub><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Ahassaansaleem28%20is%3Amerged%20repo%3Aopen-metadata%2FOpenMetadata">3&nbsp;merged</a></sub></td>

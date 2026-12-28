@@ -1,6 +1,22 @@
 {
  "merged": [
   {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 5174,
+   "title": "test(plexus): Cover LayoutManager and worker",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5174",
+   "opened": "2026-12-27T13:42:49Z",
+   "merged": "2026-12-28T07:54:20Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 5173,
+   "title": "test(plexus): Cover convInputs and getLayout",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5173",
+   "opened": "2026-12-27T13:30:35Z",
+   "merged": "2026-12-28T07:54:19Z"
+  },
+  {
    "repo": "OWASP/Nest",
    "number": 6343,
    "title": "Sync feature/o11y with main",
@@ -516,17 +532,10 @@
  "open": [
   {
    "repo": "jaegertracing/jaeger-ui",
-   "number": 5174,
-   "title": "test(plexus): Cover LayoutManager and worker",
-   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5174",
-   "opened": "2026-12-27T13:42:49Z"
-  },
-  {
-   "repo": "jaegertracing/jaeger-ui",
-   "number": 5173,
-   "title": "test(plexus): Cover convInputs and getLayout",
-   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5173",
-   "opened": "2026-12-27T13:30:35Z"
+   "number": 5184,
+   "title": "test(plexus): Cover Digraph helpers and cacheAs",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5184",
+   "opened": "2026-12-28T09:30:05Z"
   },
   {
    "repo": "OWASP/Nest",
@@ -541,6 +550,13 @@
    "title": "fix(clickhouse): Exclude upper bound of trace and span searches",
    "url": "https://github.com/jaegertracing/jaeger/pull/10651",
    "opened": "2026-12-24T04:54:06Z"
+  },
+  {
+   "repo": "jaegertracing/jaeger-ui",
+   "number": 5066,
+   "title": "feat(timeline): Add custom attribute columns",
+   "url": "https://github.com/jaegertracing/jaeger-ui/pull/5066",
+   "opened": "2026-12-19T03:58:44Z"
   },
   {
    "repo": "jaegertracing/jaeger",
