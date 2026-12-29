@@ -74,6 +74,14 @@
   },
   {
    "repo": "OWASP/Nest",
+   "number": 5928,
+   "title": "Add Agents.md",
+   "url": "https://github.com/OWASP/Nest/pull/5928",
+   "opened": "2026-11-29T06:30:05Z",
+   "merged": "2026-12-29T19:46:10Z"
+  },
+  {
+   "repo": "OWASP/Nest",
    "number": 5920,
    "title": "Sync feature/o11y with main",
    "url": "https://github.com/OWASP/Nest/pull/5920",
@@ -578,13 +586,6 @@
    "title": "fix(graph): Show span links in Trace Graph",
    "url": "https://github.com/jaegertracing/jaeger-ui/pull/4895",
    "opened": "2026-12-02T15:51:49Z"
-  },
-  {
-   "repo": "OWASP/Nest",
-   "number": 5928,
-   "title": "Add Agents.md",
-   "url": "https://github.com/OWASP/Nest/pull/5928",
-   "opened": "2026-11-29T06:30:05Z"
   },
   {
    "repo": "Apicurio/apicurio-registry",
