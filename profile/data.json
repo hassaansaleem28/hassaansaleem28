@@ -539,6 +539,13 @@
  ],
  "open": [
   {
+   "repo": "OWASP/Nest",
+   "number": 6485,
+   "title": "Replace conditional count with OpenTofu lifecycle.enabled",
+   "url": "https://github.com/OWASP/Nest/pull/6485",
+   "opened": "2026-12-30T17:27:05Z"
+  },
+  {
    "repo": "jaegertracing/jaeger-ui",
    "number": 5184,
    "title": "test(plexus): Cover Digraph helpers and cacheAs",
